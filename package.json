@@ -1,0 +1,10 @@
+{
+  "name": "gestor-usuarios",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Nexo: gestión de fichas de usuarios, roles, estados, actividad y copias JSON.",
+  "scripts": { "test": "node --test", "start": "node server.mjs" },
+  "engines": { "node": ">=22" },
+  "license": "MIT"
+}
